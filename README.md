@@ -1,87 +1,98 @@
+# QR Code Generator 🔳
 
-## Project Info
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Project Directory
+A clean, browser-based **QR code generator**. Type any text or URL and get a scannable QR code instantly — then download it as a PNG in one click. No account, no backend, no tracking.
 
-```
-├── README.md # Documentation
-├── components.json # Component library configuration
-├── index.html # Entry file
-├── package.json # Package management
-├── postcss.config.js # PostCSS configuration
-├── public # Static resources directory
-│   ├── favicon.png # Icon
-│   └── images # Image resources
-├── src # Source code directory
-│   ├── App.tsx # Entry file
-│   ├── components # Components directory
-│   ├── context # Context directory
-│   ├── db # Database configuration directory
-│   ├── hooks # Common hooks directory
-│   ├── index.css # Global styles
-│   ├── layout # Layout directory
-│   ├── lib # Utility library directory
-│   ├── main.tsx # Entry file
-│   ├── routes.tsx # Routing configuration
-│   ├── pages # Pages directory
-│   ├── services # Database interaction directory
-│   ├── types # Type definitions directory
-├── tsconfig.app.json # TypeScript frontend configuration file
-├── tsconfig.json # TypeScript configuration file
-├── tsconfig.node.json # TypeScript Node.js configuration file
-└── vite.config.ts # Vite configuration file
-```
+---
 
-## Tech Stack
+## ✨ Features
 
-Vite, TypeScript, React, Supabase
+- ⚡ **Instant generation** — convert any text, URL, phone number or contact info into a QR code
+- ⬇️ **Download as PNG** — save the generated QR image locally
+- 🧹 **Clear** — reset the input and remove the generated code
+- ✅ **Input validation** — friendly toast notifications when the input is empty
+- 📱 **Responsive design** — works on mobile and desktop
+- 🧩 **Modern UI** — shadcn/ui + Radix primitives, Lucide icons, Tailwind CSS
+- 🚫 **Custom 404 page** and SPA routing
 
-## Development Guidelines
+---
 
-### How to edit code locally?
+## 🛠️ Tech Stack
 
-You can choose [VSCode](https://code.visualstudio.com/Download) or any IDE you prefer. The only requirement is to have Node.js and npm installed.
+| Layer | Technology |
+|---|---|
+| Framework | React · TypeScript · Vite |
+| UI | shadcn/ui (Radix UI) · Tailwind CSS · Lucide icons |
+| QR rendering | [`qrcode`](https://www.npmjs.com/package/qrcode) |
+| Routing | React Router |
+| Notifications | Sonner / toast |
+| Linting | Biome · tsgo · repo check scripts |
 
-### Environment Requirements
+---
+
+## 📁 Project Structure
 
 ```
-# Node.js ≥ 20
-# npm ≥ 10
-Example:
-# node -v   # v20.18.3
-# npm -v    # 10.8.2
+├── src/
+│   ├── pages/
+│   │   ├── QRCodeGenerator.tsx   # main tool
+│   │   └── NotFound.tsx
+│   ├── components/ui/            # shadcn/ui components
+│   ├── hooks/                    # use-debounce, use-toast, ...
+│   └── lib/utils.ts
+├── docs/prd.md                   # product requirements
+├── public/
+└── vite.config.ts
 ```
 
-### Installing Node.js on Windows
+---
 
-```
-# Step 1: Visit the Node.js official website: https://nodejs.org/, click download. The website will automatically suggest a suitable version (32-bit or 64-bit) for your system.
-# Step 2: Run the installer: Double-click the downloaded installer to run it.
-# Step 3: Complete the installation: Follow the installation wizard to complete the process.
-# Step 4: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
-```
+## 🚀 Getting Started
 
-### Installing Node.js on macOS
+### Prerequisites
+- Node.js 18+
+- pnpm
 
-```
-# Step 1: Using Homebrew (Recommended method): Open Terminal. Type the command `brew install node` and press Enter. If Homebrew is not installed, you need to install it first by running the following command in Terminal:
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-Alternatively, use the official installer: Visit the Node.js official website. Download the macOS .pkg installer. Open the downloaded .pkg file and follow the prompts to complete the installation.
-# Step 2: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
-```
+### Run locally
 
-### After installation, follow these steps:
-
-```
-# Step 1: Download the code package
-# Step 2: Extract the code package
-# Step 3: Open the code package with your IDE and navigate into the code directory
-# Step 4: In the IDE terminal, run the command to install dependencies: npm i
-# Step 5: In the IDE terminal, run the command to start the development server: npm run dev -- --host 127.0.0.1
-# Step 6: if step 5 failed, try this command to start the development server: npx vite --host 127.0.0.1
+```bash
+git clone https://github.com/tahadeab/qr-code-generator.git
+cd qr-code-generator
+pnpm install
+pnpm dev        # http://localhost:5173
 ```
 
-### How to develop backend services?
+### Production build
 
-Configure environment variables and install relevant dependencies.If you need to use a database, please use the official version of Supabase.
+```bash
+pnpm build      # outputs to dist/
+pnpm preview
+```
 
+### Lint / checks
+
+```bash
+pnpm lint
+```
+
+---
+
+## 🧭 Usage
+
+1. Type or paste the content you want to encode.
+2. Click **Generate** — the QR code appears immediately.
+3. Click **Download** to save it as `qrcode.png`.
+4. Click **Clear** to start over.
+
+---
+
+## 📄 License
+
+MIT — see [LICENSE](LICENSE).
+
+**Author:** Taha Dhiab · [github.com/tahadeab-ai](https://github.com/tahadeab-ai)
