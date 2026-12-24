@@ -2,6 +2,7 @@
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-tahadeab.github.io%2Fqr--code--generator-2ea44f?style=flat&logo=githubpages&logoColor=white)](https://tahadeab.github.io/qr-code-generator/)
 [![Release](https://img.shields.io/github/v/release/tahadeab/qr-code-generator?style=flat&logo=github)](https://github.com/tahadeab/qr-code-generator/releases/latest)
+[![CodeQL](https://github.com/tahadeab/qr-code-generator/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/qr-code-generator/actions/workflows/codeql.yml)
 
 [![CI](https://github.com/tahadeab/qr-code-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/qr-code-generator/actions/workflows/ci.yml)
 
